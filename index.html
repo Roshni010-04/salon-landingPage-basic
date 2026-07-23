@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty Salon</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff8fc;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#ff4d88;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff4d88;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:70px 8%;
+flex-wrap:wrap;
+}
+
+.left{
+flex:1;
+animation:slideLeft 1s ease;
+}
+
+.left h1{
+font-size:55px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.left span{
+color:#ff4d88;
+}
+
+.left p{
+margin-bottom:30px;
+font-size:18px;
+color:#666;
+}
+
+button{
+padding:14px 32px;
+border:none;
+border-radius:30px;
+background:#ff4d88;
+color:white;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 25px rgba(255,77,136,.35);
+}
+
+.right{
+flex:1;
+text-align:center;
+animation:float 3s infinite ease-in-out;
+}
+
+.right img{
+width:90%;
+max-width:500px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+/* SERVICES */
+
+.services{
+padding:70px 8%;
+text-align:center;
+}
+
+.services h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.card:hover{
+transform:translateY(-12px);
+}
+
+/* CTA */
+
+.cta{
+padding:70px 8%;
+text-align:center;
+background:linear-gradient(135deg,#ff4d88,#ff80ab);
+color:white;
+}
+
+.cta h2{
+font-size:38px;
+margin-bottom:15px;
+}
+
+.cta button{
+background:white;
+color:#ff4d88;
+margin-top:25px;
+}
+
+/* FOOTER */
+
+footer{
+padding:25px;
+background:#222;
+color:white;
+text-align:center;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideLeft{
+
+from{
+opacity:0;
+transform:translateX(-80px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+@keyframes float{
+
+50%{
+transform:translateY(-15px);
+}
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.left h1{
+font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">Glow Salon</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h1>Feel Beautiful <span>Every Day</span></h1>
+
+<p>
+Luxury Hair, Makeup & Spa Services for every occasion.
+Experience beauty like never before.
+</p>
+
+<button>Book Appointment</button>
+
+</div>
+
+<div class="right">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=900" alt="Salon">
+
+</div>
+
+</section>
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600">
+
+<h3>Hair Styling</h3>
+
+<p>Modern haircut & styling.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://i.pinimg.com/originals/f6/2c/bc/f62cbc89529e38db61911e77faec4f61.jpg">
+
+<h3>Bridal Makeup</h3>
+
+<p>Professional makeup artists.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600">
+
+<h3>Luxury Facial</h3>
+
+<p>Glow with premium skincare.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Book Your Beauty Session Today</h2>
+
+<p>Get 20% OFF on your first appointment.</p>
+
+<button>Book Now</button>
+
+</section>
+
+<footer>
+
+© 2026 Glow Beauty Salon | Designed with ❤️
+
+</footer>
+
+</body>
+</html>
